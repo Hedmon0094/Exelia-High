@@ -1,0 +1,1 @@
+import{b1 as i}from"./app-DxuliCi2.js";const n={itemsPerPage:15,apiEndpoint:"",restApiEndpoint:""},s=i(e=>({...n,setItemsPerPage:t=>e({itemsPerPage:t}),setApiEndpoint:t=>e({apiEndpoint:t}),setRestApiEndpoint:t=>e({restApiEndpoint:t})}));export{s as u};
